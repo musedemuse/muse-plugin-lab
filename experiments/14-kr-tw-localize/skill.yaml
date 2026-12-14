@@ -1,0 +1,5 @@
+name: kr_tw_localize_check
+title: 韓国語・繁体字ローカライズ確認
+description: "日本語のスペースやスキルを韓国・台湾・香港向けに出すときの、翻訳の自然さ・文字数・日付や通貨表記を確認する。アジア圏向けに公開したいときに使う。 Check Korean and Traditional Chinese localization of Japanese Spaces and skills before publishing."
+category: productivity
+include_in_prompt: true

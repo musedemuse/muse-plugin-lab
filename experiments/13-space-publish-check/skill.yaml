@@ -1,0 +1,5 @@
+name: space_publish_check
+title: スペース公開前チェック
+description: "スペースを公開・共有する前に、個人情報・秘密情報・他人の情報が画面やデータに混ざっていないか点検する。スペースを共有したい、公開リンクを作りたいときに使う。 Check a Space for personal or secret information before sharing it publicly."
+category: productivity
+include_in_prompt: true

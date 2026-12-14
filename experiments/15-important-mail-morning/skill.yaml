@@ -1,0 +1,5 @@
+name: important_mail_morning
+title: 重要メールだけ朝通知
+description: "Gmailから返信が必要なもの・期限があるものだけを抜き出して朝に知らせ、返信の下書きまで用意する。メールが多くて大事なものを見落とすときに使う。 Surface only the emails that need a reply or have a deadline, with reply drafts ready."
+category: productivity
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: approval_triage
+title: 承認待ちトリアージ
+description: "溜まった承認待ちを危険度・期限・影響範囲で仕分けて、まとめて判断できる一覧にする。承認待ちが溜まった、何から判断すればいいか分からないときに使う。 Triage pending approvals by risk, deadline and impact so they can be decided in one pass."
+category: productivity
+include_in_prompt: true

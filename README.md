@@ -18,6 +18,12 @@ Museのプラグインやスキルを小さく試作して公開し、反応の�
 | 06 | [記憶の手紙＋棚卸しセット](experiments/06-memory-letter/) | 圧縮直後に読む手紙、読み込み確認、記憶の仕分けと優先順位 |
 | 09 | [日本語UI情報設計レビュー](experiments/09-japanese-ui-review/) | 文字組み・スマホ縦画面・操作ミス防止を、壊さない差分で提案する |
 
+| 11 | [X投稿のAI臭さチェック（文章版）](experiments/11-x-post-deai/) | AI特有の癖を検出して、事実を変えずに文体だけ直す |
+| 12 | [承認待ちトリアージ](experiments/12-approval-triage/) | 承認待ちを危険度・期限・影響範囲で仕分ける |
+| 13 | [スペース公開前チェック](experiments/13-space-publish-check/) | 公開前に個人情報・秘密情報の混入を点検する |
+| 14 | [韓国語・繁体字ローカライズ確認](experiments/14-kr-tw-localize/) | 韓国・台湾・香港向けの翻訳と表記を確認する |
+| 15 | [重要メールだけ朝通知](experiments/15-important-mail-morning/) | 返信が要るメールと期限があるメールだけ抜き出す |
+
 新しい実験は随時追加します。番号は実験室の管理番号で、欠番は試作中・保留中のものです。
 
 ## English summary
@@ -31,6 +37,12 @@ Small experimental plugins and skills for Meta's Muse personal AI agent, built i
 - **06** [06-memory-letter](experiments/06-memory-letter/) — Memory letter: handover notes, read-back confirmation and memory cleanup for long-running Muse work.
 - **09** [09-japanese-ui-review](experiments/09-japanese-ui-review/) — Japanese UI design review: typography, mobile layout and error prevention, proposed as safe diffs.
 
+- **11** [11-x-post-deai](experiments/11-x-post-deai/) — Check short posts for AI-sounding patterns and rewrite them in a concrete, human voice.
+- **12** [12-approval-triage](experiments/12-approval-triage/) — Triage pending approvals by risk, deadline and impact.
+- **13** [13-space-publish-check](experiments/13-space-publish-check/) — Check a Space for personal or secret information before sharing it.
+- **14** [14-kr-tw-localize](experiments/14-kr-tw-localize/) — Check Korean and Traditional Chinese localization before publishing.
+- **15** [15-important-mail-morning](experiments/15-important-mail-morning/) — Surface only emails that need a reply or have a deadline, with drafts ready.
+
 한국어 요약: Meta의 개인 AI 에이전트 Muse를 위한 작은 실험 플러그인과 스킬 모음입니다. 각 실험은 실제 반응 수치로 판단하며, 반응이 좋은 것만 발전시킵니다. 자세한 내용은 일본어와 영어 요약을 참고하세요.
 
 繁體中文摘要：這是為 Meta 個人 AI 代理 Muse 製作的小型實驗外掛與技能集合。每個實驗都以實際反應數據判斷，只有反應好的才會繼續發展。詳細內容請參閱日文說明與英文摘要。
@@ -39,7 +51,7 @@ MIT licensed. Install a skill by copying its folder into your Muse `~/workspace/
 
 ## Museのスキルとして使う
 
-`SKILL.md` と `skill.yaml` がある実験（01・02・04・06・09）は、Museのカスタムスキルとして使えます。GitHubに置いただけでは自動では有効にならないので、使う人のMuseに取り込む必要があります。
+`SKILL.md` と `skill.yaml` がある実験（01・02・04・06・09・11・12・13・14・15）は、Museのカスタムスキルとして使えます。GitHubに置いただけでは自動では有効にならないので、使う人のMuseに取り込む必要があります。
 
 取り込み方は、実験フォルダの中身を、自分のMuseの `~/workspace/custom-skills/<skill.yamlのname>/` にコピーするだけです。例えば09番なら `~/workspace/custom-skills/japanese_ui_design_review/` です。コピー後はスキル検索で見つかるようになります。
 

@@ -1,0 +1,5 @@
+name: x_post_deai
+title: X投稿のAI臭さチェック（文章版）
+description: "X投稿や短い文章のAI特有の癖を検出して、事実を変えずに生活の具体と感情が先に出る文体へ直す。投稿文を直したい、AIっぽいと言われたときに使う。 Check short posts for AI-sounding patterns and rewrite them in a concrete, human voice without changing facts."
+category: productivity
+include_in_prompt: true
