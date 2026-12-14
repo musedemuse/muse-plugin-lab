@@ -1,0 +1,5 @@
+name: "voice_setup_doctor"
+title: "音声導入の診断・圧縮ヘルパー"
+description: "Muse向け音声合成（irodori-cpu等のTTSランタイム）の導入前チェック、失敗時の診断、生成音声の圧縮・長文分割・字幕生成を行う。音声が動かない、ファイルが大きい、長文を読ませたいときに使う。 Preflight checks, failure diagnosis and audio post-processing (compression, splitting, subtitles) for local voice runtimes."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "safety_screened_collection"
+title: "安全審査付き候補収集"
+description: "X等で見つけたMuse活用ポスト・プラグイン・スキル候補を、著者の傾向と導入手順の安全性まで審査してから採用候補にする。候補収集、プラグイン審査、スキル導入前の確認を頼まれたときに使う。 Vet Muse plugin/skill candidates from X before installing them. Excludes secret-sharing, approval-bypass and ToS-violating automation."
+category: "Work and knowledge"
+include_in_prompt: false

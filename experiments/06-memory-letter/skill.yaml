@@ -1,0 +1,5 @@
+name: "memory_letter_handover"
+title: "記憶の手紙＋棚卸しセット"
+description: "会話の圧縮やセッション切り替えに備えて、短い引き継ぎの手紙を書き、読み込み確認をし、記憶の優先順位・失効・棚卸しを行う。長い作業の区切り、記憶が古い・矛盾している、引き継ぎを作りたいときに使う。 Handover notes, read-back confirmation and memory cleanup for long-running Muse work."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "japanese_ui_design_review"
+title: "日本語UI情報設計レビュー"
+description: "スペースやWebアプリの画面を、日本語の文字組み・スマホ縦画面の可読性・操作ミスの防止・状態表示の観点でレビューし、壊さない差分提案を出す。画面が読みにくい、スマホで使いにくい、UIを直したいときに使う。 Typography, mobile layout and error prevention, proposed as safe diffs."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "ask_less_precheck"
+title: "聞きすぎない前提確認"
+description: "作業開始前の前提確認を、危険操作・費用・公開範囲の3点だけに絞って行う。それ以外は妥当な初期値で進め、決めたことを開示する。大きめの作業、削除や送信を含む作業、公開を伴う作業を頼まれたときに使う。 Only ask about irreversible actions, cost and audience. Decide the rest with disclosed defaults."
+category: "Work and knowledge"
+include_in_prompt: false
