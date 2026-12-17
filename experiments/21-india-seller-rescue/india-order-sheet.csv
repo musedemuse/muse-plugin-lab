@@ -1,0 +1,11 @@
+buyer,item,total,payment_method,payment_amount,utr,phone,city,pincode,decision,reasons,next_action
+Asha,cotton kurti,899,UPI,899,634829175204,9812345670,Pune,411001,PACK,Seller verified exact credit with matching UTR in own history; shipping details complete,"Pack, record tracking, send dispatch update"
+Rohan,sneakers,1499,UPI,1499,512938475610,9820011223,Kolkata,700089,STOP,Screenshot only; seller has not found the credit in own bank/UPI history; Rush pressure present; do not skip verification,Do not ship; resolve payment risk first
+Meera,saree,2499,UPI,2499,123456789012,9845012345,Bengaluru,560038,STOP,"UTR is not a plausible 12-digit reference (missing, wrong length, or filler sequence)",Do not ship; resolve payment risk first
+Vikram,watch,1999,UPI,19999,771204938561,9811098765,Delhi,110001,STOP,Overpay-and-refund request before verified credit,Do not ship; resolve payment risk first
+Sana,handbag,1199,UPI,1199,512938475610,9895011223,Kochi,682031,STOP,Same UTR used on multiple orders (old payment shown again),Do not ship; resolve payment risk first
+Arjun,headphones,999,UPI,999,402918375640,9876543210,Chennai,600040,STOP,"Buyer asks seller to enter UPI PIN / accept collect request to ""receive"" money; receiving never needs a PIN",Do not ship; resolve payment risk first
+Priya,dress material,1299,UPI,1299,918273645091,9833011223,Mumbai,400053,STOP,Payment shown as pending/processing; it can fail and reverse without crediting the seller,Do not ship; resolve payment risk first
+Kabir,t-shirt pack,799,COD,,,9818765432,Noida,201309,PACK,COD details complete and buyer confirmed exact total,"Pack, record tracking, send dispatch update"
+Divya,kurti set,1099,COD,,,9847011223,Kochi,682017,STOP,Previous RTO/refused parcel and no advance taken,Do not ship; resolve payment risk first
+Imran,shoes,1599,COD,,,12345,Hyderabad,5000,HOLD,"Missing COD details: address, valid 10-digit mobile, valid 6-digit pincode",Send confirmation / complete missing details

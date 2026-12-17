@@ -23,6 +23,7 @@ Museのプラグインやスキルを小さく試作して公開し、反応の�
 | 13 | [スペース公開前チェック](experiments/13-space-publish-check/) | 公開前に個人情報・秘密情報の混入を点検する |
 | 14 | [韓国語・繁体字ローカライズ確認](experiments/14-kr-tw-localize/) | 韓国・台湾・香港向けの翻訳と表記を確認する |
 | 15 | [重要メールだけ朝通知](experiments/15-important-mail-morning/) | 返信が要るメールと期限があるメールだけ抜き出す |
+| 21 | [India Seller Rescue](experiments/21-india-seller-rescue/) | インドのWhatsApp販売者向け。UPI支払い確認とCOD注文をPACK/HOLD/STOPに仕分ける（英語・Hinglish） |
 
 新しい実験は随時追加します。番号は実験室の管理番号で、欠番は試作中・保留中のものです。
 
@@ -42,6 +43,7 @@ Small experimental plugins and skills for Meta's Muse personal AI agent, built i
 - **13** [13-space-publish-check](experiments/13-space-publish-check/) — Check a Space for personal or secret information before sharing it.
 - **14** [14-kr-tw-localize](experiments/14-kr-tw-localize/) — Check Korean and Traditional Chinese localization before publishing.
 - **15** [15-important-mail-morning](experiments/15-important-mail-morning/) — Surface only emails that need a reply or have a deadline, with drafts ready.
+- **21** [21-india-seller-rescue](experiments/21-india-seller-rescue/) — For Indian WhatsApp/Instagram sellers: turn UPI payment screenshots and COD orders into a PACK / HOLD / STOP shipping list with Hinglish reply drafts. Published early for the India launch; synthetic-sample validation only, seller testers welcome.
 
 한국어 요약: Meta의 개인 AI 에이전트 Muse를 위한 작은 실험 플러그인과 스킬 모음입니다. 각 실험은 실제 반응 수치로 판단하며, 반응이 좋은 것만 발전시킵니다. 자세한 내용은 일본어와 영어 요약을 참고하세요.
 
