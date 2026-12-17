@@ -12,6 +12,8 @@ work Muse just landed in.
 - **04** [Ask Less](experiments/04-ask-less/README.en.md) — Muse asks only about irreversible actions, cost, and audience. Everything else, it just does and reports.
 - **06** [Memory Letter](experiments/06-memory-letter/README.en.md) — long projects that survive context compression.
 - **09** [Mobile UI Review](experiments/09-japanese-ui-review/README.en.md) — information design for budget Android phones and small screens.
+- **37** [India Starter Pack](experiments/37-india-starter-pack/) — new to Muse in India? Your first 10 skills, pick 3 by seller / student / creator.
+- **38** [India 30 Prompts](experiments/38-india-30-prompts/) — copy-paste prompts for WhatsApp selling, UPI/COD, exams, jobs, travel, Hinglish rewrites.
 - Also in English: [02 Voice Setup Doctor](experiments/02-voice-setup-doctor/README.en.md), [12 Approval Triage](experiments/12-approval-triage/README.en.md), [13 Publish Check](experiments/13-space-publish-check/README.en.md), [14 Localization Check](experiments/14-kr-tw-localize/README.en.md), [15 Important Mail](experiments/15-important-mail-morning/README.en.md).
 
 Everything is an experiment (v0.1), judged by real reaction numbers. Only
