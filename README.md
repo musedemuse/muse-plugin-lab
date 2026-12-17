@@ -6,7 +6,13 @@ work Muse just landed in.
 
 **Start here (India):**
 - **21** [India Seller Rescue](experiments/21-india-seller-rescue/) — a payment screenshot is not payment. Sort UPI/COD orders into PACK / HOLD / STOP with Hinglish reply drafts.
-- More India packs are being converted from our Japanese experiments below.
+- **01** [Install Quarantine](experiments/01-safety-screened-collection/README.en.md) — before you install a forwarded skill or APK, check what it asks for: OTPs, UPI PINs, approval bypass.
+- **05** [De-AI Image Filter](experiments/05-deai/README.en.md) — AI product posters that look printed, not generated. For WhatsApp/Instagram/Meesho sellers.
+- **11** [De-AI Post Check](experiments/11-x-post-deai/README.en.md) — does your English/Hinglish post sound like a person or a template?
+- **04** [Ask Less](experiments/04-ask-less/README.en.md) — Muse asks only about irreversible actions, cost, and audience. Everything else, it just does and reports.
+- **06** [Memory Letter](experiments/06-memory-letter/README.en.md) — long projects that survive context compression.
+- **09** [Mobile UI Review](experiments/09-japanese-ui-review/README.en.md) — information design for budget Android phones and small screens.
+- Also in English: [02 Voice Setup Doctor](experiments/02-voice-setup-doctor/README.en.md), [12 Approval Triage](experiments/12-approval-triage/README.en.md), [13 Publish Check](experiments/13-space-publish-check/README.en.md), [14 Localization Check](experiments/14-kr-tw-localize/README.en.md), [15 Important Mail](experiments/15-important-mail-morning/README.en.md).
 
 Everything is an experiment (v0.1), judged by real reaction numbers. Only
 what hits gets developed further. Feedback and breakage reports welcome as
