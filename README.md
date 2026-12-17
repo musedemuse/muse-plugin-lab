@@ -1,4 +1,19 @@
-# MUSE de MUSE LAB — プラグイン実験
+# MUSE de MUSE LAB — Muse plugins, India first
+
+Muse launched in India on 2026-12-16. This lab now builds for Indian users
+first: WhatsApp sellers, UPI/COD orders, Hinglish chats, and the everyday
+work Muse just landed in.
+
+**Start here (India):**
+- **21** [India Seller Rescue](experiments/21-india-seller-rescue/) — a payment screenshot is not payment. Sort UPI/COD orders into PACK / HOLD / STOP with Hinglish reply drafts.
+- More India packs are being converted from our Japanese experiments below.
+
+Everything is an experiment (v0.1), judged by real reaction numbers. Only
+what hits gets developed further. Feedback and breakage reports welcome as
+Issues. Follow along on X: @musedemuse
+
+---
+
 
 Museのプラグインやスキルを小さく試作して公開し、反応の数字で判定する実験の置き場です。
 当たったものだけ伸ばし、外れたものは理由を記録して終了します。数字は実測だけ載せます。
