@@ -7,6 +7,12 @@ Android later), so this pack moved from "pre-launch stockpile" to prototype.
 It turns orders and payment details into a **PACK / HOLD / STOP** list, with
 reasons, next actions, Hinglish message drafts, and a CSV order sheet.
 
+## Try it now (no install)
+
+On WhatsApp/iOS Muse, skip the folder copy: paste the prompt in
+[TRY-IT-NOW.md](TRY-IT-NOW.md) and run its 5 synthetic orders
+(expected PACK 1 / HOLD 2 / STOP 2).
+
 ## Run the sample
 
 ```bash

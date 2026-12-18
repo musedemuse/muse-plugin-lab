@@ -148,6 +148,16 @@ def message(order, status, reasons=''):
     if 'mismatch' in reasons.lower():
         return (f"Namaste {name}, {item} ka total ₹{total} hai, lekin mere account mein jo credit dikha woh isse alag hai. "
                 "Pack karne se pehle please amount dobara check kar lijiye.")
+    if 'UTR was not recorded' in reasons:
+        return (f"Namaste {name}, {item} ka payment check kar raha/rahi hoon. "
+                "Please apne payment ka 12-digit UTR bhej dijiye, taaki main apni history se exact match kar sakun. "
+                "Match hote hi pack kar dunga/dungi.")
+    if 'shipping details incomplete' in reasons:
+        return (f"Namaste {name}, {item} ka payment mil gaya hai, dhanyavaad! "
+                "Pack karne se pehle please apna sahi 10-digit mobile number, full address aur pincode confirm kar dijiye.")
+    if 'advance must be recorded' in reasons:
+        return (f"Namaste {name}, {item} ke liye advance mil gaya hai. "
+                "Shipping charge confirm karke main aaj hi pack kar dunga/dungi, tracking bhej dunga/dungi.")
     if (order.get('payment_method') or '').upper() == 'COD':
         return (f"Namaste {name}, {item} pack karne se pehle please confirm kar dijiye: COD total ₹{total}, "
                 f"address {order.get('address') or '____'}, pincode {order.get('pincode') or '____'}, mobile {order.get('phone') or '____'}. "

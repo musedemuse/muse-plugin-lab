@@ -1,0 +1,8 @@
+{"note":"Synthetic edge cases 2026-12-18. No real buyer data.","orders":[
+{"buyer":"E1 amount off by 1","item":"kurti","total":899,"payment_method":"UPI","payment_amount":898,"utr":"634829175299","seller_history_checked":true,"phone":"9812345670","address":"1 MG Road","city":"Pune","pincode":"411001"},
+{"buyer":"E2 COD advance paid previous RTO","item":"kurti","total":1099,"payment_method":"COD","cod_confirmed":true,"previous_rto":true,"advance_received":true,"phone":"9847011223","address":"5 Kaloor","city":"Kochi","pincode":"682017"},
+{"buyer":"E3 UPI no UTR history checked","item":"saree","total":2499,"payment_method":"UPI","payment_amount":2499,"seller_history_checked":true,"phone":"9845012345","address":"9 Indiranagar","city":"Bengaluru","pincode":"560038"},
+{"buyer":"E4 COD complete but unconfirmed","item":"shoes","total":1599,"payment_method":"COD","cod_confirmed":false,"phone":"9818765432","address":"31 Sector 62","city":"Noida","pincode":"201309"},
+{"buyer":"E5 UPI exact but phone invalid","item":"watch","total":1999,"payment_method":"UPI","payment_amount":1999,"utr":"771204938599","seller_history_checked":true,"phone":"12345","address":"22 CP","city":"Delhi","pincode":"110001"},
+{"buyer":"E6 collect request Hinglish chat","item":"headphones","total":999,"payment_method":"UPI","payment_amount":999,"utr":"402918375699","seller_history_checked":true,"pin_to_receive_request":true,"phone":"9876543210","address":"7 Anna Nagar","city":"Chennai","pincode":"600040"}
+]}
